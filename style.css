@@ -1,0 +1,71 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-align: center;
+  font-family: Roboto;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 128.571% */
+}
+
+.link {
+  color: #4150f7;
+}
+
+.esquerda {
+  width: 40%;
+}
+.esquerda img{
+  width: 700px;
+}
+.direita {
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 36px;
+}
+.direita-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+input {
+  height: 38px;
+  width: 270px;
+  align-items: center;
+  border-radius: 3px;
+  border: 1px solid var(--instagram-com-alto, #dbdbdb);
+  background: var(--instagram-com-alabaster, #fafafa);
+}
+
+button {
+  height: 32px;
+  width: 270px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  opacity: 0.7;
+  background: #4a5df9;
+  color: white;
+}
+button:hover {
+  opacity: 1;
+}
+.facebook {
+  color: #0095f6;
+  font-style: normal;
+  font-weight: 700;
+}
+.novaconta{
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
